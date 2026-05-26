@@ -5,3 +5,14 @@ Shared/*_original.jpeg
 # Node
 node_modules/
 package-lock.json
+
+# Python / automation
+.env
+.venv/
+__pycache__/
+*.pyc
+.playwright/
+logs/*.log
+output/api_response.json
+output/session_state.json
+data/private/
